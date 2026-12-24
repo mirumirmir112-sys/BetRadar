@@ -24,5 +24,8 @@ jobs:
 
       - name: Start BET RADAR
         env:
-          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+         
+
+BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
         run: python bot.py
