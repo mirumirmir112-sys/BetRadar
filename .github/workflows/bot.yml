@@ -24,7 +24,7 @@ jobs:
           python-version: '3.12'
 
       - name: Install libraries
-        run: pip install pyTelegramBotAPI requests
+        run: pip install pyTelegramBotAPI requests deep-translator
 
       - name: Start BET RADAR
         env:
