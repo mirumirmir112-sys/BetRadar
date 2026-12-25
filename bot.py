@@ -1,4 +1,23 @@
 
+from deep_translator import GoogleTranslator
+
+translator = GoogleTranslator(source="auto", target="ru")
+
+translation_cache = {}
+
+def translate(text):
+    if not text:
+        return text
+
+    if text in translation_cache:
+        return translation_cache[text]
+
+    try:
+        result = translator.translate(text)
+        translation_cache[text] = result
+        return result
+    except Exception:
+        return text
 import os
 import telebot
 import requests
